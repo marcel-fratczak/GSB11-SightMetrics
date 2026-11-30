@@ -5012,7 +5012,7 @@
       "version": "0.8.3-2"
     },
     {
-      "bom-ref": "pkg:deb/debian/libzstd1@1.5.7%2Bdfsg-1?distro=debian-13.8",
+      "bom-ref": "pkg:deb/debian/libzstd1@1.5.7%2Bdfsg-1%2Bdeb13u1?distro=debian-13.8",
       "licenses": [
         {
           "license": {
@@ -5036,15 +5036,15 @@
         }
       ],
       "name": "libzstd1",
-      "purl": "pkg:deb/debian/libzstd1@1.5.7%2Bdfsg-1?distro=debian-13.8",
+      "purl": "pkg:deb/debian/libzstd1@1.5.7%2Bdfsg-1%2Bdeb13u1?distro=debian-13.8",
       "supplier": {
         "name": "RPM packaging team <team+pkg-rpm@tracker.debian.org>"
       },
       "type": "library",
-      "version": "1.5.7+dfsg-1"
+      "version": "1.5.7+dfsg-1+deb13u1"
     },
     {
-      "bom-ref": "pkg:deb/debian/login.defs@4.17.4-2?distro=debian-13.8&epoch=1",
+      "bom-ref": "pkg:deb/debian/login.defs@4.17.4-2%2Bdeb13u1?distro=debian-13.8&epoch=1",
       "licenses": [
         {
           "license": {
@@ -5068,12 +5068,12 @@
         }
       ],
       "name": "login.defs",
-      "purl": "pkg:deb/debian/login.defs@4.17.4-2?distro=debian-13.8&epoch=1",
+      "purl": "pkg:deb/debian/login.defs@4.17.4-2%2Bdeb13u1?distro=debian-13.8&epoch=1",
       "supplier": {
         "name": "Shadow package maintainers <pkg-shadow-devel@lists.alioth.debian.org>"
       },
       "type": "library",
-      "version": "1:4.17.4-2"
+      "version": "1:4.17.4-2+deb13u1"
     },
     {
       "bom-ref": "pkg:deb/debian/login@4.16.0-2%2Breally2.41.5-0%2Bdeb13u1?distro=debian-13.8&epoch=1",
@@ -5799,7 +5799,7 @@
       "version": "3.5.9-1~deb13u1"
     },
     {
-      "bom-ref": "pkg:deb/debian/passwd@4.17.4-2?distro=debian-13.8&epoch=1",
+      "bom-ref": "pkg:deb/debian/passwd@4.17.4-2%2Bdeb13u1?distro=debian-13.8&epoch=1",
       "licenses": [
         {
           "license": {
@@ -5823,12 +5823,12 @@
         }
       ],
       "name": "passwd",
-      "purl": "pkg:deb/debian/passwd@4.17.4-2?distro=debian-13.8&epoch=1",
+      "purl": "pkg:deb/debian/passwd@4.17.4-2%2Bdeb13u1?distro=debian-13.8&epoch=1",
       "supplier": {
         "name": "Shadow package maintainers <pkg-shadow-devel@lists.alioth.debian.org>"
       },
       "type": "library",
-      "version": "1:4.17.4-2"
+      "version": "1:4.17.4-2+deb13u1"
     },
     {
       "bom-ref": "pkg:deb/debian/perl-base@5.40.1-6%2Bdeb13u1?distro=debian-13.8",
