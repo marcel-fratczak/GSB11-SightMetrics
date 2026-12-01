@@ -312,6 +312,12 @@ hier nicht beheben:
   Go-Stdlib-CVEs in `crypto/tls`, `crypto/x509`, `net/url`, HTTP/2 und DNS.
   `gosu` liest `/etc/passwd`, ruft `setuid` und `exec` – keiner dieser
   Codepfade wird erreicht. Im Entrypoint kommt es genau einmal vor.
+  Belegt mit [`govulncheck`](https://go.dev/blog/vuln) v1.1.4 im Binärmodus
+  gegen das amd64-Binary aus `mariadb:10.11` (gosu 1.20, Go 1.24.6, geprüft am
+  01.12.2026): *„Your code is affected by 0 vulnerabilities“*. Ein
+  Upstream-Fix kommt nicht – gosu baut laut seiner
+  [SECURITY.md](https://github.com/tianon/gosu/blob/master/SECURITY.md)
+  bewusst nicht neu für Go-CVEs in Code, den es nie aufruft.
 - Ein Wechsel auf `mariadb:11.4` hilft nicht: dort stecken dieselben
   systemd-CVEs und derselbe `gosu`-Build (geprüft am 02.09.2026).
 
