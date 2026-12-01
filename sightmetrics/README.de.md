@@ -91,6 +91,8 @@ SM_LOG_FORMAT=json_ecs ./fetch_loki_logs.sh --url http://loki:3100 --query '{job
 # 3) Im Backend ansehen:
 #    http://localhost:8091/typo3/   (admin / SightMetrics-Admin-2026!)
 #    -> Modul  Web > "Web Analytics"
+#    Port 8091 lauscht nur auf 127.0.0.1; auf einem entfernten Host per
+#    SSH-Tunnel: ssh -L 8091:127.0.0.1:8091 <host>
 ```
 
 Für den **Produktivbetrieb** siehe
@@ -180,10 +182,10 @@ extension/lint.sh         # nur Lint: PHPStan Level max + strict-rules + TYPO3-C
 ```
 
 Tests laufen auf mehreren Ebenen (alle in CI, siehe `.github/workflows/ci.yml`):
-DuckDB-Pipeline-Suite, PHP Unit/Functional (TYPO3 13.4/14 × PHP 8.2–8.4),
+DuckDB-Pipeline-Suite, PHP Unit/Functional (TYPO3 13.4/14 × PHP 8.2–8.5),
 JavaScript-Typcheck (`tsc --checkJs`) + jsdom-Smoke-Test, ein
 **Contract-Test** (Ingestion schreibt → Extension liest, gegen eine echte
-MariaDB) und ein **E2E**-Lauf (Puppeteer gegen das echte TYPO3-Backend).
+MariaDB) und ein **E2E**-Lauf (Puppeteer gegen das echte TYPO3-Backend unter v13 und v14).
 
 Der Extension-Quellcode (`extension/sight_metrics/`) wird live in den
 Demo-Stack gebindmountet (siehe `demo/docker-compose.yaml`) — Änderungen
@@ -194,7 +196,7 @@ nötig.
 
 ## Technologie-Stack
 
-TYPO3 v13.4 LTS / v14 · PHP 8.2–8.4 · DuckDB 1.5.6 (statisches Binary in
+TYPO3 v13.4 LTS / v14 · PHP 8.2–8.5 · DuckDB 1.5.6 (statisches Binary in
 `ingestion/bin/`) · MariaDB · [Chart.js](https://www.chartjs.org/)
 (Trend-/Stunden-Chart) · [Leaflet](https://leafletjs.com/) (Besucherkarte).
 Das Frontend des Backend-Moduls besteht aus nativen ES-Modulen (kein
@@ -207,7 +209,7 @@ Build-Schritt), geladen über TYPO3s `JavaScriptModules.php`.
 1. Version in `extension/sight_metrics/ext_emconf.php`, im `<project>`-Release
    von `Documentation/guides.xml` und in der `CHANGELOG.md`-Überschrift
    anheben, danach `./run-tests.sh` laufen lassen.
-2. Taggen: `git tag -a v2.1.1 -m "SightMetrics 2.1.1" && git push --tags`.
+2. Taggen: `git tag -a v2.1.2 -m "SightMetrics 2.1.2" && git push --tags`.
 
 Der Tag startet zwei Workflows: `image.yml` baut das Ingestion-Image und
 schiebt es nach GHCR, `ter.yml` veröffentlicht die Extension im TER. Der
@@ -216,6 +218,11 @@ TER-Job prüft zuerst den Tag gegen `ext_emconf.php` und das CHANGELOG und
 `TYPO3_API_TOKEN` fehlt. Vorausgesetzt werden der auf extensions.typo3.org
 registrierte Extension-Key `sight_metrics` und ein typo3.org-Access-Token mit
 dem Scope `extension:write`.
+
+Das Ingestion-Image wird nur bei einem Tag neu gebaut. Die Runtime-Stage führt
+`apt-get upgrade` aus, jeder Tag liefert also auch die aktuellen
+Debian-Sicherheitsupdates mit; meldet Trivy im veröffentlichten Image behebbare
+OS-Befunde, ist ein Patch-Release der Weg, es aufzufrischen.
 
 ## Versionierung & Upgrades
 

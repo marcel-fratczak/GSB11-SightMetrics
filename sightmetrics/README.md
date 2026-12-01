@@ -88,6 +88,8 @@ SM_LOG_FORMAT=json_ecs ./fetch_loki_logs.sh --url http://loki:3100 --query '{job
 # 3) View in the backend:
 #    http://localhost:8091/typo3/   (admin / SightMetrics-Admin-2026!)
 #    -> module  Web > "Web Analytics"
+#    Port 8091 is bound to 127.0.0.1 only; on a remote host use an SSH
+#    tunnel: ssh -L 8091:127.0.0.1:8091 <host>
 ```
 
 For **production operation** see
@@ -173,10 +175,10 @@ extension/lint.sh         # lint only: PHPStan level max + strict-rules + TYPO3 
 ```
 
 Testing happens at several levels (all in CI, see `.github/workflows/ci.yml`):
-DuckDB pipeline suite, PHP unit/functional (TYPO3 13.4/14 × PHP 8.2–8.4),
+DuckDB pipeline suite, PHP unit/functional (TYPO3 13.4/14 × PHP 8.2–8.5),
 JavaScript typecheck (`tsc --checkJs`) + jsdom smoke, a **contract test**
 (ingestion writes → extension reads, against a real MariaDB), and an
-**e2e** run (Puppeteer against the real TYPO3 backend).
+**e2e** run (Puppeteer against the real TYPO3 v13 and v14 backend).
 
 The extension source (`extension/sight_metrics/`) is bind-mounted live into
 the demo stack (see `demo/docker-compose.yaml`) — changes are visible in the
@@ -186,7 +188,7 @@ running container immediately, no copy/sync step needed.
 
 ## Technology stack
 
-TYPO3 v13.4 LTS / v14 · PHP 8.2–8.4 · DuckDB 1.5.6 (static binary in
+TYPO3 v13.4 LTS / v14 · PHP 8.2–8.5 · DuckDB 1.5.6 (static binary in
 `ingestion/bin/`) · MariaDB · [Chart.js](https://www.chartjs.org/)
 (trend/hourly chart) · [Leaflet](https://leafletjs.com/) (visitor map). The
 backend module frontend consists of native ES modules (no build step),
@@ -199,7 +201,7 @@ loaded via TYPO3's `JavaScriptModules.php`.
 1. Bump `extension/sight_metrics/ext_emconf.php`, the `<project>` release in
    `Documentation/guides.xml` and the `CHANGELOG.md` heading to the new
    version, then run `./run-tests.sh`.
-2. Tag it: `git tag -a v2.1.1 -m "SightMetrics 2.1.1" && git push --tags`.
+2. Tag it: `git tag -a v2.1.2 -m "SightMetrics 2.1.2" && git push --tags`.
 
 The tag triggers two workflows: `image.yml` builds and pushes the ingestion
 image to GHCR, `ter.yml` publishes the extension to the TER. The TER job
@@ -208,6 +210,11 @@ itself (without failing) while the repository secret `TYPO3_API_TOKEN` is
 missing. It needs the extension key `sight_metrics` registered on
 extensions.typo3.org and a typo3.org access token with the scope
 `extension:write`.
+
+The ingestion image is only rebuilt on a tag. Its runtime stage runs
+`apt-get upgrade`, so every tag also ships the current Debian security fixes;
+when Trivy reports fixable OS findings in the published image, a patch release
+is the way to refresh it.
 
 ## Versioning & upgrades
 

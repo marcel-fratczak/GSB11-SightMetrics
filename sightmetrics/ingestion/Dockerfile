@@ -23,8 +23,10 @@ FROM debian:trixie-slim
 
 # default-mysql-client provides mysql + mysqldump (for backup_cube.sh / rotate_cube_secret.sh).
 # curl + jq are required by fetch_loki_logs.sh and tools/fetch_bot_list.sh.
-# apt-get upgrade: pull Debian security fixes the base image tag doesn't carry yet.
-RUN apt-get update && apt-get upgrade -y && apt-get install -y --no-install-recommends \
+# apt-get upgrade pulls in Debian security fixes that are newer than the
+# debian:trixie-slim base image (e.g. libzstd1), so every rebuild is patched.
+RUN apt-get update && apt-get upgrade -y --no-install-recommends \
+ && apt-get install -y --no-install-recommends \
       bash python3 ca-certificates time gettext-base default-mysql-client \
       curl jq \
  && rm -rf /var/lib/apt/lists/*
@@ -79,5 +81,9 @@ RUN duckdb -c "INSTALL mysql; INSTALL inet;" \
 # No secret in the image: CUBE_DSN/CUBE_DSN_FILE is injected at runtime.
 # Default run imports all sites; for a single import:
 #   docker run --rm … sightmetrics-ingestion load_cube.sh /logs/x.log "Site" 1
+# One-shot batch job (CronJob), no long-running service -> no healthcheck;
+# monitoring via exit code and the optional HEALTHCHECK_URL heartbeat.
+HEALTHCHECK NONE
+
 ENTRYPOINT ["bash"]
 CMD ["run_all.sh"]
