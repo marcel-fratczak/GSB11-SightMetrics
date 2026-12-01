@@ -12,3 +12,7 @@
 
 # macOS
 .DS_Store
+
+# Lokaler Sicherheitsbericht (beschreibt Angriffswege, nie committen)
+# Local security report (describes attack paths, never commit)
+security_audit.md
