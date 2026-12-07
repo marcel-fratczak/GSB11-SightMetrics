@@ -1722,11 +1722,11 @@
       "version": "2026f-r0"
     },
     {
-      "bom-ref": "pkg:apk/alpine/xz-libs@5.8.4-r0?distro=3.24.4",
+      "bom-ref": "pkg:apk/alpine/xz-libs@5.8.5-r0?distro=3.24.4",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "8501065b1862821630174c663b45974462c296e1"
+          "content": "6ed2d7756078e89c67006a596e56fcc1d0a7c0e8"
         }
       ],
       "licenses": [
@@ -1752,12 +1752,12 @@
         }
       ],
       "name": "xz-libs",
-      "purl": "pkg:apk/alpine/xz-libs@5.8.4-r0?distro=3.24.4",
+      "purl": "pkg:apk/alpine/xz-libs@5.8.5-r0?distro=3.24.4",
       "supplier": {
         "name": "Natanael Copa <ncopa@alpinelinux.org>"
       },
       "type": "library",
-      "version": "5.8.4-r0"
+      "version": "5.8.5-r0"
     },
     {
       "bom-ref": "pkg:apk/alpine/zlib@1.4-r0?distro=3.24.4",
