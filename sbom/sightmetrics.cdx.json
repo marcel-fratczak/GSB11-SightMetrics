@@ -1362,7 +1362,7 @@
       "version": "1.0.8-6"
     },
     {
-      "bom-ref": "pkg:deb/debian/libc-bin@2.41-12%2Bdeb13u5?distro=debian-13.8",
+      "bom-ref": "pkg:deb/debian/libc-bin@2.41-12%2Bdeb13u6?distro=debian-13.8",
       "licenses": [
         {
           "license": {
@@ -1526,15 +1526,15 @@
         }
       ],
       "name": "libc-bin",
-      "purl": "pkg:deb/debian/libc-bin@2.41-12%2Bdeb13u5?distro=debian-13.8",
+      "purl": "pkg:deb/debian/libc-bin@2.41-12%2Bdeb13u6?distro=debian-13.8",
       "supplier": {
         "name": "GNU Libc Maintainers <debian-glibc@lists.debian.org>"
       },
       "type": "library",
-      "version": "2.41-12+deb13u5"
+      "version": "2.41-12+deb13u6"
     },
     {
-      "bom-ref": "pkg:deb/debian/libc6@2.41-12%2Bdeb13u5?distro=debian-13.8",
+      "bom-ref": "pkg:deb/debian/libc6@2.41-12%2Bdeb13u6?distro=debian-13.8",
       "licenses": [
         {
           "license": {
@@ -1698,12 +1698,12 @@
         }
       ],
       "name": "libc6",
-      "purl": "pkg:deb/debian/libc6@2.41-12%2Bdeb13u5?distro=debian-13.8",
+      "purl": "pkg:deb/debian/libc6@2.41-12%2Bdeb13u6?distro=debian-13.8",
       "supplier": {
         "name": "GNU Libc Maintainers <debian-glibc@lists.debian.org>"
       },
       "type": "library",
-      "version": "2.41-12+deb13u5"
+      "version": "2.41-12+deb13u6"
     },
     {
       "bom-ref": "pkg:deb/debian/libcap-ng0@0.8.5-4%2Bb1?distro=debian-13.8",

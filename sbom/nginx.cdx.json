@@ -123,11 +123,11 @@
       "version": "3.14.1-r0"
     },
     {
-      "bom-ref": "pkg:apk/alpine/apk-tools@3.0.11-r0?distro=3.24.4",
+      "bom-ref": "pkg:apk/alpine/apk-tools@3.0.12-r0?distro=3.24.4",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "2d6f2c4643be202e52cc411704314967c86d54a3"
+          "content": "19409f67028224e3f047c320b115760f2ad916fe"
         }
       ],
       "licenses": [
@@ -138,12 +138,12 @@
         }
       ],
       "name": "apk-tools",
-      "purl": "pkg:apk/alpine/apk-tools@3.0.11-r0?distro=3.24.4",
+      "purl": "pkg:apk/alpine/apk-tools@3.0.12-r0?distro=3.24.4",
       "supplier": {
         "name": "Natanael Copa <ncopa@alpinelinux.org>"
       },
       "type": "library",
-      "version": "3.0.11-r0"
+      "version": "3.0.12-r0"
     },
     {
       "bom-ref": "pkg:apk/alpine/brotli-libs@1.2.1-r0?distro=3.24.4",
@@ -424,11 +424,11 @@
       "version": "1.0-r0"
     },
     {
-      "bom-ref": "pkg:apk/alpine/libapk@3.0.11-r0?distro=3.24.4",
+      "bom-ref": "pkg:apk/alpine/libapk@3.0.12-r0?distro=3.24.4",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "5a4fb1d072a9299cdc5be4de40a9b7bfd57002d8"
+          "content": "75f30294d6692de947ecaf8f92bea841e2a69546"
         }
       ],
       "licenses": [
@@ -439,12 +439,12 @@
         }
       ],
       "name": "libapk",
-      "purl": "pkg:apk/alpine/libapk@3.0.11-r0?distro=3.24.4",
+      "purl": "pkg:apk/alpine/libapk@3.0.12-r0?distro=3.24.4",
       "supplier": {
         "name": "Natanael Copa <ncopa@alpinelinux.org>"
       },
       "type": "library",
-      "version": "3.0.11-r0"
+      "version": "3.0.12-r0"
     },
     {
       "bom-ref": "pkg:apk/alpine/libavif@1.4.1-r0?distro=3.24.4",
@@ -1409,11 +1409,11 @@
       "version": "1.70.0-r0"
     },
     {
-      "bom-ref": "pkg:apk/alpine/nginx-module-acme@1.30.8.0.4.2-r1?distro=3.24.4",
+      "bom-ref": "pkg:apk/alpine/nginx-module-acme@1.30.9.0.4.2-r1?distro=3.24.4",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "6244e7370129f6dd1923933f06299938fc0c2437"
+          "content": "bb120a74cab191833f35aa5b51d5892123d1ea89"
         }
       ],
       "licenses": [
@@ -1434,19 +1434,19 @@
         }
       ],
       "name": "nginx-module-acme",
-      "purl": "pkg:apk/alpine/nginx-module-acme@1.30.8.0.4.2-r1?distro=3.24.4",
+      "purl": "pkg:apk/alpine/nginx-module-acme@1.30.9.0.4.2-r1?distro=3.24.4",
       "supplier": {
         "name": "NGINX Packaging <nginx-packaging@f5.com>"
       },
       "type": "library",
-      "version": "1.30.8.0.4.2-r1"
+      "version": "1.30.9.0.4.2-r1"
     },
     {
-      "bom-ref": "pkg:apk/alpine/nginx-module-geoip@1.30.8-r1?distro=3.24.4",
+      "bom-ref": "pkg:apk/alpine/nginx-module-geoip@1.30.9-r1?distro=3.24.4",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "6d9040923e05cda5ca882109eba5b25e962131de"
+          "content": "8e01e613e599541361f3ac4185cb27dc22df9fe9"
         }
       ],
       "licenses": [
@@ -1467,19 +1467,19 @@
         }
       ],
       "name": "nginx-module-geoip",
-      "purl": "pkg:apk/alpine/nginx-module-geoip@1.30.8-r1?distro=3.24.4",
+      "purl": "pkg:apk/alpine/nginx-module-geoip@1.30.9-r1?distro=3.24.4",
       "supplier": {
         "name": "NGINX Packaging <nginx-packaging@f5.com>"
       },
       "type": "library",
-      "version": "1.30.8-r1"
+      "version": "1.30.9-r1"
     },
     {
-      "bom-ref": "pkg:apk/alpine/nginx-module-image-filter@1.30.8-r1?distro=3.24.4",
+      "bom-ref": "pkg:apk/alpine/nginx-module-image-filter@1.30.9-r1?distro=3.24.4",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "6e0d6925685682d50b28c3c397d66fe78ae5c002"
+          "content": "bdc5836f4a99f8778e54591df3024bc1dd530eff"
         }
       ],
       "licenses": [
@@ -1500,19 +1500,19 @@
         }
       ],
       "name": "nginx-module-image-filter",
-      "purl": "pkg:apk/alpine/nginx-module-image-filter@1.30.8-r1?distro=3.24.4",
+      "purl": "pkg:apk/alpine/nginx-module-image-filter@1.30.9-r1?distro=3.24.4",
       "supplier": {
         "name": "NGINX Packaging <nginx-packaging@f5.com>"
       },
       "type": "library",
-      "version": "1.30.8-r1"
+      "version": "1.30.9-r1"
     },
     {
-      "bom-ref": "pkg:apk/alpine/nginx-module-njs@1.30.8.1.0.2-r1?distro=3.24.4",
+      "bom-ref": "pkg:apk/alpine/nginx-module-njs@1.30.9.1.0.2-r1?distro=3.24.4",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "a0a80b977e77614ae10023846129aec733590284"
+          "content": "e3b9bb27ee1b87af85b2c685dd0ddabec7a6e065"
         }
       ],
       "licenses": [
@@ -1533,19 +1533,19 @@
         }
       ],
       "name": "nginx-module-njs",
-      "purl": "pkg:apk/alpine/nginx-module-njs@1.30.8.1.0.2-r1?distro=3.24.4",
+      "purl": "pkg:apk/alpine/nginx-module-njs@1.30.9.1.0.2-r1?distro=3.24.4",
       "supplier": {
         "name": "NGINX Packaging <nginx-packaging@f5.com>"
       },
       "type": "library",
-      "version": "1.30.8.1.0.2-r1"
+      "version": "1.30.9.1.0.2-r1"
     },
     {
-      "bom-ref": "pkg:apk/alpine/nginx-module-xslt@1.30.8-r1?distro=3.24.4",
+      "bom-ref": "pkg:apk/alpine/nginx-module-xslt@1.30.9-r1?distro=3.24.4",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "2e901caaaa973aee2d585ebc8ef119806af6540a"
+          "content": "fe2fa8b08771ca463d92adfd673ce5a93588fd05"
         }
       ],
       "licenses": [
@@ -1566,19 +1566,19 @@
         }
       ],
       "name": "nginx-module-xslt",
-      "purl": "pkg:apk/alpine/nginx-module-xslt@1.30.8-r1?distro=3.24.4",
+      "purl": "pkg:apk/alpine/nginx-module-xslt@1.30.9-r1?distro=3.24.4",
       "supplier": {
         "name": "NGINX Packaging <nginx-packaging@f5.com>"
       },
       "type": "library",
-      "version": "1.30.8-r1"
+      "version": "1.30.9-r1"
     },
     {
-      "bom-ref": "pkg:apk/alpine/nginx@1.30.8-r1?distro=3.24.4",
+      "bom-ref": "pkg:apk/alpine/nginx@1.30.9-r1?distro=3.24.4",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "9b8a12642e13ed9552b43903bfb5c5c6ba37b04f"
+          "content": "c4fd54794db1b21d2fb6998ad6342894e5125c98"
         }
       ],
       "licenses": [
@@ -1599,12 +1599,12 @@
         }
       ],
       "name": "nginx",
-      "purl": "pkg:apk/alpine/nginx@1.30.8-r1?distro=3.24.4",
+      "purl": "pkg:apk/alpine/nginx@1.30.9-r1?distro=3.24.4",
       "supplier": {
         "name": "NGINX Packaging <nginx-packaging@f5.com>"
       },
       "type": "library",
-      "version": "1.30.8-r1"
+      "version": "1.30.9-r1"
     },
     {
       "bom-ref": "pkg:apk/alpine/pcre2@10.49-r0?distro=3.24.4",
