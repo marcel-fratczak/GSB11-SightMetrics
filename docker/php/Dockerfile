@@ -14,7 +14,7 @@
 # "PHP2Shell", RCE, CVSS 9.2). Neue Patch-Releases schlägt Dependabot vor.
 # Patch version pinned (since 8.3.36 for CVE-2026-109618/-109619, "PHP2Shell",
 # RCE, CVSS 9.2). Dependabot proposes subsequent patch releases.
-FROM php:8.3.37-fpm-bookworm
+FROM php:8.3.38-fpm-bookworm
 
 RUN apt-get update && apt-get upgrade -y && apt-get install -y --no-install-recommends \
         default-mysql-client \
