@@ -123,11 +123,11 @@
       "version": "3.14.1-r0"
     },
     {
-      "bom-ref": "pkg:apk/alpine/apk-tools@3.0.13-r0?distro=3.24.4",
+      "bom-ref": "pkg:apk/alpine/apk-tools@3.0.15-r0?distro=3.24.4",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "553511b6a3e3023cc06b4d65d1853c72860461f2"
+          "content": "01d675b5dacf57ae8e89f52017984577faeed896"
         }
       ],
       "licenses": [
@@ -138,12 +138,12 @@
         }
       ],
       "name": "apk-tools",
-      "purl": "pkg:apk/alpine/apk-tools@3.0.13-r0?distro=3.24.4",
+      "purl": "pkg:apk/alpine/apk-tools@3.0.15-r0?distro=3.24.4",
       "supplier": {
         "name": "Natanael Copa <ncopa@alpinelinux.org>"
       },
       "type": "library",
-      "version": "3.0.13-r0"
+      "version": "3.0.15-r0"
     },
     {
       "bom-ref": "pkg:apk/alpine/brotli-libs@1.2.1-r0?distro=3.24.4",
@@ -424,11 +424,11 @@
       "version": "1.0-r0"
     },
     {
-      "bom-ref": "pkg:apk/alpine/libapk@3.0.13-r0?distro=3.24.4",
+      "bom-ref": "pkg:apk/alpine/libapk@3.0.15-r0?distro=3.24.4",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "7fd05e96fee56295cff874b10b27cb09229b6651"
+          "content": "1eeb18c633c6dc872c8750a0ffd644d3a821f88c"
         }
       ],
       "licenses": [
@@ -439,12 +439,12 @@
         }
       ],
       "name": "libapk",
-      "purl": "pkg:apk/alpine/libapk@3.0.13-r0?distro=3.24.4",
+      "purl": "pkg:apk/alpine/libapk@3.0.15-r0?distro=3.24.4",
       "supplier": {
         "name": "Natanael Copa <ncopa@alpinelinux.org>"
       },
       "type": "library",
-      "version": "3.0.13-r0"
+      "version": "3.0.15-r0"
     },
     {
       "bom-ref": "pkg:apk/alpine/libavif@1.4.1-r0?distro=3.24.4",
